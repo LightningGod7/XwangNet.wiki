@@ -32,3 +32,7 @@ Massive list of various routers
 Image dumps:
 https://people.debian.org/~aurel32/qemu/
 https://people.debian.org/~gio/dqib/
+
+
+ASUS DUMP:
+https://github.com/blackfuel/asuswrt-rt-ax88u/
