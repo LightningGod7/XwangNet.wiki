@@ -6,8 +6,10 @@ Forum for Asus Router Firmware
 Specific Devices
  Misc: https://gitbook.seguranca-informatica.pt/arm/reverse-iot-devices/reverse-asus-rt-ac5300
  TP-LINK: https://thottysploity.github.io/posts/cve-2024-53375/
+
 HowTo Blogs:
 https://www.zerodayinitiative.com/blog/2020/5/27/mindshare-how-to-just-emulate-it-with-qemu
+
 ARM - https://azeria-labs.com/lab-vm-2-0/
 
 
