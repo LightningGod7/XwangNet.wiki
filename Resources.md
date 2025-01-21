@@ -36,3 +36,6 @@ https://people.debian.org/~gio/dqib/
 
 ASUS DUMP:
 https://github.com/blackfuel/asuswrt-rt-ax88u/
+
+TCL TV Firmware:
+https://support.halabtech.com/index.php?a=downloads&b=folder&id=132150
