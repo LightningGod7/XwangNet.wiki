@@ -2,10 +2,10 @@ Directories
 
 ## Device dumps & PoC
 ~/nodes/  
-  └── device-brand/  
-      └── device-name/  
-          └── firmware-dump  
-          └── poc  
+    └── device-brand/  
+        └── device-name/  
+            └── firmware-dump  
+            └── poc  
   
 ## Node Emulation  
 ~/XwangNet/emulation  
