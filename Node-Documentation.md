@@ -2,25 +2,25 @@ Directories
 
 ## Device dumps & PoC
 ~/nodes/  
-&nbsp;&nbsp;└── device-brand/  
-        └── device-name/  
-            └── firmware-dump  
-            └── poc  
-  
+&nbsp;&nbsp;&nbsp;&nbsp;└── device-brand/  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── device-name/  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── firmware-dump  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── poc  
+
 ## Node Emulation  
 ~/XwangNet/emulation  
-  └── network  
-      └── nodeX  
-          └── Dockerfile  
-          └── node-resource  
-              └── kernel  
-              └── image  
-              └── launch-nodeX-script  
-              └── port-forwards-needed  
-          └── resolv-template  
-  └── templates  
-      └── node-launch-template  
-      └── Dockerfile-template  
+&nbsp;&nbsp;&nbsp;&nbsp;└── network  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── nodeX  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── Dockerfile  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── node-resource  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── kernel  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── image  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── launch-nodeX-script  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── port-forwards-needed  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── resolv-template  
+&nbsp;&nbsp;&nbsp;&nbsp;└── templates  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── node-launch-template  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── Dockerfile-template  
 
 # Building image
 `cd XwangNet/emulation/network/nodeX/ ` 
