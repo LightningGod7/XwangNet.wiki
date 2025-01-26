@@ -2,7 +2,7 @@ Directories
 
 ## Device dumps & PoC
 ~/nodes/  
-&nbsp;└── device-brand/  
+&nbsp;&nbsp;└── device-brand/  
         └── device-name/  
             └── firmware-dump  
             └── poc  
