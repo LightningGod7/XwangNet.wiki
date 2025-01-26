@@ -23,7 +23,7 @@ Directories
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── Dockerfile-template  
 
 # Building image
-`cd XwangNet/emulation/network/nodeX/ ` 
+`cd XwangNet/emulation/network/nodeX/ `   
 `docker build -t <image-name> .`  
   
 # Starting containerized emulation  
