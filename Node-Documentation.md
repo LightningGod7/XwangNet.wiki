@@ -29,9 +29,11 @@ Directories
 # Starting containerized emulation  
   
 ## From XwangNet2  
-start existing container: docker start cde
-access webserver: http://127.0.0.1
-access emulated device shell: `ssh root@localhost -p 2222` (password root)
+start existing container: `docker start cde`
+  
+access webserver: `http://127.0.0.1`  
+
+access emulated device shell: `ssh root@localhost -p 2222` (password root)  
   
 ## From externel machine  
 download <device-name>-dockerimage.tar  
